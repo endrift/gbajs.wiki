@@ -1,3 +1,4 @@
+
 <table id="chart">
 <thead>
 <tr>
@@ -76,7 +77,7 @@
 			<li>OBJ window not implemented</li>
 		</ul>
 	</td>
-	<td><a href="https://github.com/jpfau/gbajs/commit/382ceade9710658af13b1d2fca1f9d8d1ca6dd06">382cead</a></td>
+	<td><a href="https://github.com/jpfau/gbajs/commit/dbe44b6e1895f763f5857806e113fca14188150b">dbe44b6</a></td>
 </tr>
 <tr>
 	<td>Final Fantasy Tactics Advance</td>
@@ -89,7 +90,7 @@
 			<li><strong>Crashes when trying to load saves</strong></li>
 		</ul>
 	</td>
-	<td><a href="https://github.com/jpfau/gbajs/commit/382ceade9710658af13b1d2fca1f9d8d1ca6dd06">382cead</a></td>
+	<td><a href="https://github.com/jpfau/gbajs/commit/dbe44b6e1895f763f5857806e113fca14188150b">dbe44b6</a></td>
 </tr>
 <tr>
 	<td>F-Zero - Maximum Velocity</td>
@@ -105,24 +106,24 @@
 <tr>
 	<td>Golden Sun</td>
 	<td>AGSE</td>
-	<td>Crashes during gameplay</td>
+	<td>Playable</td>
 	<td>
 		<ul>
-			<li>Crashes early on in gameplay</li>
+			<li>Minor graphical glitching</li>
 		</ul>
 	</td>
-	<td><a href="https://github.com/jpfau/gbajs/commit/382ceade9710658af13b1d2fca1f9d8d1ca6dd06">382cead</a></td>
+	<td><a href="https://github.com/jpfau/gbajs/commit/dbe44b6e1895f763f5857806e113fca14188150b">dbe44b6</a></td>
 </tr>
 <tr>
 	<td>The Legend of Zelda: A Link to the Past - Four Swords</td>
 	<td>AZLE</td>
-	<td>Crashes before gameplay</td>
+	<td>Playable</td>
 	<td>
 		<ul>
-			<li>Crashes on bad memory access</li>
+			<li>Severe graphical glitching</li>
 		</ul>
 	</td>
-	<td><a href="https://github.com/jpfau/gbajs/commit/382ceade9710658af13b1d2fca1f9d8d1ca6dd06">382cead</a></td>
+	<td><a href="https://github.com/jpfau/gbajs/commit/dbe44b6e1895f763f5857806e113fca14188150b">dbe44b6</a></td>
 </tr>
 <tr>
 	<td>The Legend of Zelda: Minish Cap</td>
@@ -133,7 +134,7 @@
 			<li>Freezes when trying to load save</li>
 		</ul>
 	</td>
-	<td><a href="https://github.com/jpfau/gbajs/commit/382ceade9710658af13b1d2fca1f9d8d1ca6dd06">382cead</a></td>
+	<td><a href="https://github.com/jpfau/gbajs/commit/dbe44b6e1895f763f5857806e113fca14188150b">dbe44b6</a></td>
 </tr>
 <tr>
 	<td>Mario &amp; Luigi: Superstar Saga</td>
@@ -145,7 +146,7 @@
 			<li>Minor graphical glitching</li>
 		</ul>
 	</td>
-	<td><a href="https://github.com/jpfau/gbajs/commit/da0d4a5560e83d339b536a4b3dad4b1188e63bc5">da0d4a5</a></td>
+	<td><a href="https://github.com/jpfau/gbajs/commit/dbe44b6e1895f763f5857806e113fca14188150b">dbe44b6</a></td>
 </tr>
 <tr>
 	<td>Mega Man Battle Network</td>
@@ -260,7 +261,7 @@
 			<li>Crashes on bad memory access</li>
 		</ul>
 	</td>
-	<td><a href="https://github.com/jpfau/gbajs/commit/da0d4a5560e83d339b536a4b3dad4b1188e63bc5">da0d4a5</a></td>
+	<td><a href="https://github.com/jpfau/gbajs/commit/dbe44b6e1895f763f5857806e113fca14188150b">dbe44b6</a></td>
 </tr>
 <tr>
 	<td>Super Mario Advance 3: Yoshi's Island</td>
@@ -272,7 +273,7 @@
 			<li>Severe graphical glitching</li>
 		</ul>
 	</td>
-	<td><a href="https://github.com/jpfau/gbajs/commit/da0d4a5560e83d339b536a4b3dad4b1188e63bc5">da0d4a5</a></td>
+	<td><a href="https://github.com/jpfau/gbajs/commit/dbe44b6e1895f763f5857806e113fca14188150b">dbe44b6</a></td>
 </tr>
 </tbody>
 </table>
