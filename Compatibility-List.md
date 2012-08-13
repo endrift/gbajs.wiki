@@ -1,4 +1,3 @@
-
 <table id="chart">
 <thead>
 <tr>
@@ -16,10 +15,10 @@
 	<td>Crashes before intro</td>
 	<td>
 		<ul>
-			<li>Crashes on unimplemented SWI (RLUnCompVRAM)</li>
+			<li>Crashes on bad memory access</li>
 		</ul>
 	</td>
-	<td><a href="https://github.com/jpfau/gbajs/commit/382ceade9710658af13b1d2fca1f9d8d1ca6dd06">382cead</a></td>
+	<td><a href="https://github.com/jpfau/gbajs/commit/4ac266c82f51d933d3f4f701405b209fdcbd1137">4ac266c</a></td>
 </tr>
 <tr>
 	<td>Breath of Fire</td>
@@ -69,15 +68,14 @@
 <tr>
 	<td>Fire Emblem</td>
 	<td>AE7E</td>
-	<td>Crashes during intro</td>
+	<td>Crashes before gameplay</td>
 	<td>
 		<ul>
 			<li>Crashes on bad memory access</li>
-			<li>Severe graphical glitching</li>
 			<li>OBJ window not implemented</li>
 		</ul>
 	</td>
-	<td><a href="https://github.com/jpfau/gbajs/commit/dbe44b6e1895f763f5857806e113fca14188150b">dbe44b6</a></td>
+	<td><a href="https://github.com/jpfau/gbajs/commit/c6ea4fbcf17fb1ec459f2c114719d8d44f8ce226">c6ea4fb</a></td>
 </tr>
 <tr>
 	<td>Final Fantasy Tactics Advance</td>
@@ -95,13 +93,13 @@
 <tr>
 	<td>F-Zero - Maximum Velocity</td>
 	<td>AFZE</td>
-	<td>Crashes before intro</td>
+	<td>Playable</td>
 	<td>
 		<ul>
-			<li>Crashes on unimplemented SWI (RLUnCompVRAM)</li>
+			<li>Minor graphical glitching</li>
 		</ul>
 	</td>
-	<td><a href="https://github.com/jpfau/gbajs/commit/382ceade9710658af13b1d2fca1f9d8d1ca6dd06">382cead</a></td>
+	<td><a href="https://github.com/jpfau/gbajs/commit/4627f18aa0f6c5356f66a915f9ee9883a4282251">4627f18</a></td>
 </tr>
 <tr>
 	<td>Golden Sun</td>
@@ -120,10 +118,10 @@
 	<td>Playable</td>
 	<td>
 		<ul>
-			<li>Severe graphical glitching</li>
+			<li>Minor graphical glitching</li>
 		</ul>
 	</td>
-	<td><a href="https://github.com/jpfau/gbajs/commit/dbe44b6e1895f763f5857806e113fca14188150b">dbe44b6</a></td>
+	<td><a href="https://github.com/jpfau/gbajs/commit/c6ea4fbcf17fb1ec459f2c114719d8d44f8ce226">c6ea4fb</a></td>
 </tr>
 <tr>
 	<td>The Legend of Zelda: Minish Cap</td>
@@ -134,7 +132,7 @@
 			<li>Freezes when trying to load save</li>
 		</ul>
 	</td>
-	<td><a href="https://github.com/jpfau/gbajs/commit/dbe44b6e1895f763f5857806e113fca14188150b">dbe44b6</a></td>
+	<td><a href="https://github.com/jpfau/gbajs/commit/c6ea4fbcf17fb1ec459f2c114719d8d44f8ce226">c6ea4fb</a></td>
 </tr>
 <tr>
 	<td>Mario &amp; Luigi: Superstar Saga</td>
@@ -199,10 +197,10 @@
 	<td>Playable</td>
 	<td>
 		<ul>
-			<li>Severe graphical glitching</li>
+			<li>Minor graphical glitching</li>
 		</ul>
 	</td>
-	<td><a href="https://github.com/jpfau/gbajs/commit/382ceade9710658af13b1d2fca1f9d8d1ca6dd06">382cead</a></td>
+	<td><a href="https://github.com/jpfau/gbajs/commit/c6ea4fbcf17fb1ec459f2c114719d8d44f8ce226">c6ea4fb</a></td>
 </tr>
 <tr>
 	<td>Pokemon FireRed</td>
@@ -270,10 +268,10 @@
 	<td>
 		<ul>
 			<li>Crashes on bad memory access</li>
-			<li>Severe graphical glitching</li>
+			<li>Minor graphical glitching</li>
 		</ul>
 	</td>
-	<td><a href="https://github.com/jpfau/gbajs/commit/dbe44b6e1895f763f5857806e113fca14188150b">dbe44b6</a></td>
+	<td><a href="https://github.com/jpfau/gbajs/commit/4627f18aa0f6c5356f66a915f9ee9883a4282251">4627f18</a></td>
 </tr>
 </tbody>
 </table>
