@@ -1,3 +1,4 @@
+<h3>As of Aug 14, 2012</h3>
 <table id="chart">
 <thead>
 <tr>
@@ -72,10 +73,9 @@
 	<td>
 		<ul>
 			<li>Crashes on bad memory access</li>
-			<li>OBJ window not implemented</li>
 		</ul>
 	</td>
-	<td><a href="https://github.com/jpfau/gbajs/commit/c6ea4fbcf17fb1ec459f2c114719d8d44f8ce226">c6ea4fb</a></td>
+	<td><a href="https://github.com/jpfau/gbajs/commit/fb0894b346a530021fe99a66ca2a7e2af764d675">fb0894b</a></td>
 </tr>
 <tr>
 	<td>Final Fantasy Tactics Advance</td>
@@ -96,10 +96,10 @@
 	<td>Playable</td>
 	<td>
 		<ul>
-			<li>Minor graphical glitching</li>
+			<li>No known problems</li>
 		</ul>
 	</td>
-	<td><a href="https://github.com/jpfau/gbajs/commit/4627f18aa0f6c5356f66a915f9ee9883a4282251">4627f18</a></td>
+	<td><a href="https://github.com/jpfau/gbajs/commit/fb0894b346a530021fe99a66ca2a7e2af764d675">fb0894b</a></td>
 </tr>
 <tr>
 	<td>Golden Sun</td>
@@ -121,7 +121,7 @@
 			<li>Minor graphical glitching</li>
 		</ul>
 	</td>
-	<td><a href="https://github.com/jpfau/gbajs/commit/c6ea4fbcf17fb1ec459f2c114719d8d44f8ce226">c6ea4fb</a></td>
+	<td><a href="https://github.com/jpfau/gbajs/commit/fb0894b346a530021fe99a66ca2a7e2af764d675">fb0894b</a></td>
 </tr>
 <tr>
 	<td>The Legend of Zelda: Minish Cap</td>
@@ -144,7 +144,7 @@
 			<li>Minor graphical glitching</li>
 		</ul>
 	</td>
-	<td><a href="https://github.com/jpfau/gbajs/commit/dbe44b6e1895f763f5857806e113fca14188150b">dbe44b6</a></td>
+	<td><a href="https://github.com/jpfau/gbajs/commit/fb0894b346a530021fe99a66ca2a7e2af764d675">fb0894b</a></td>
 </tr>
 <tr>
 	<td>Mega Man Battle Network</td>
@@ -200,7 +200,7 @@
 			<li>Minor graphical glitching</li>
 		</ul>
 	</td>
-	<td><a href="https://github.com/jpfau/gbajs/commit/c6ea4fbcf17fb1ec459f2c114719d8d44f8ce226">c6ea4fb</a></td>
+	<td><a href="https://github.com/jpfau/gbajs/commit/fb0894b346a530021fe99a66ca2a7e2af764d675">fb0894b</a></td>
 </tr>
 <tr>
 	<td>Pokemon FireRed</td>
@@ -221,10 +221,9 @@
 	<td>
 		<ul>
 			<li>No RTC</li>
-			<li>OBJ window not implemented</li>
 		</ul>
 	</td>
-	<td><a href="https://github.com/jpfau/gbajs/commit/382ceade9710658af13b1d2fca1f9d8d1ca6dd06">382cead</a></td>
+	<td><a href="https://github.com/jpfau/gbajs/commit/764ab870937d860a7c83c5772e8177046d65fce0">764ab87</a></td>
 </tr>
 <tr>
 	<td>Sonic Advance</td>
@@ -268,10 +267,9 @@
 	<td>
 		<ul>
 			<li>Crashes on bad memory access</li>
-			<li>Minor graphical glitching</li>
 		</ul>
 	</td>
-	<td><a href="https://github.com/jpfau/gbajs/commit/4627f18aa0f6c5356f66a915f9ee9883a4282251">4627f18</a></td>
+	<td><a href="https://github.com/jpfau/gbajs/commit/17f8888181759e9c0c1217621ca58ce40306ff03">17f8888</a></td>
 </tr>
 </tbody>
 </table>
