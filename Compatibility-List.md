@@ -138,9 +138,20 @@
 			<li>
 				Browser specific issues:
 				<ul>
-					<li>Crashes on loade in Safari + WebKit Nightlies</li>
+					<li>Crashes on load in Safari + WebKit Nightlies</li>
 				</ul>
 			</li>
+		</ul>
+	</td>
+	<td><a href="https://github.com/jpfau/gbajs/commit/ca48a98af56899ff39048e1f31586a63530696c4">ca48a98</a></td>
+</tr>
+<tr>
+	<td>Kingdom Hearts: Chain of Memories</td>
+	<td>B8CE</td>
+	<td>Playable</td>
+	<td>
+		<ul>
+			<li>No known issues</li>
 		</ul>
 	</td>
 	<td><a href="https://github.com/jpfau/gbajs/commit/ca48a98af56899ff39048e1f31586a63530696c4">ca48a98</a></td>
@@ -194,7 +205,7 @@
 			<li>
 				Browser specific issues:
 				<ul>
-					<li>Crashes on loade in Safari + WebKit Nightlies</li>
+					<li>Crashes on load in Safari + WebKit Nightlies</li>
 				</ul>
 			</li>
 		</ul>
