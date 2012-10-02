@@ -1,4 +1,4 @@
-<h3>As of Sept 30, 2012</h3>
+<h3>As of Oct 2, 2012</h3>
 <table id="chart">
 <thead>
 <tr>
@@ -19,7 +19,7 @@
 			<li>
 				Graphical issues:
 				<ul>
-					<li>Max's portraitis misaligned during part of the intro</li>
+					<li>Max's portrait is misaligned during part of the intro</li>
 					<li>The top line of dialog boxes is garbage</li>
 					<li>Layering issues when selecting a game mode</li>
 				</ul>
@@ -294,7 +294,12 @@
 	<td>Playable</td>
 	<td>
 		<ul>
-			<li>No known issues</li>
+			<li>
+				Graphical issues:
+				<ul>
+					<li>When entering a battle with a wild Pokémon, the top scanline will draw misaligned</li>
+				</ul>
+			</li>
 		</ul>
 	</td>
 	<td><a href="https://github.com/jpfau/gbajs/commit/ca48a98af56899ff39048e1f31586a63530696c4">ca48a98</a></td</tr>
@@ -330,6 +335,7 @@
 			<li>
 				Graphical issues:
 				<ul>
+					<li>On the intro screen, the top scanline is not properly obscured</li>
 					<li>Stage select screen is black</li>
 				</ul>
 			</li>
