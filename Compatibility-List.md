@@ -1,4 +1,4 @@
-<h3>As of Oct 7, 2012</h3>
+<h3>As of Oct 12, 2012</h3>
 <table id="chart">
 <thead>
 <tr>
@@ -78,22 +78,14 @@
 	<td>Playable</td>
 	<td>
 		<ul>
-			<li>Inconsisent speed</li>
 			<li>
 				Graphical issues:
 				<ul>
-					<li>Load/save screen has graphical garbage</li>
-				</ul>
-			</li>
-			<li>
-				Browser specific issues:
-				<ul>
-					<li>Crashes on battle screen if left idle in Safari + WebKit Nightlies</li>
-				</ul>
+					<li>The palette flashes the wrong color when starting a new game.</li>
 			</li>
 		</ul>
 	</td>
-	<td><a href="https://github.com/jpfau/gbajs/commit/e47e84d79fdbde933713f8eabcd3132b9130c986">e47e84d</a></td>
+	<td><a href="https://github.com/jpfau/gbajs/commit/8f3b84e6bbe2ffc393828f371996f48186081b8c">8f3b84e</a></td>
 </tr>
 <tr>
 	<td>Final Fantasy Tactics Advance</td>
@@ -128,12 +120,6 @@
 				<ul>
 					<li>Sun flare in intro is blended when it shouldn't be</li>
 					<li>Framedrop causes some flashing effects to be broken</li>
-				</ul>
-			</li>
-			<li>
-				Browser specific issues:
-				<ul>
-					<li>Crashes on load in Safari + WebKit Nightlies</li>
 				</ul>
 			</li>
 		</ul>
@@ -197,15 +183,9 @@
 		<ul>
 			<li>Slow</li>
 			<li>Lan will randomly pick up his PET if you walk around too much without picking it up</li>
-			<li>
-				Browser specific issues:
-				<ul>
-					<li>Crashes on load in Safari + WebKit Nightlies</li>
-				</ul>
-			</li>
 		</ul>
 	</td>
-	<td><a href="https://github.com/jpfau/gbajs/commit/ca48a98af56899ff39048e1f31586a63530696c4">ca48a98</a></td>
+	<td><a href="https://github.com/jpfau/gbajs/commit/8f3b84e6bbe2ffc393828f371996f48186081b8c">8f3b84e</a></td>
 </tr>
 <tr>
 	<td>Mega Man Zero</td>
